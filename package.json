@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "sanity":"npx playwright test --grep=@sanity"
+    "sanity": "npx playwright test --grep=@sanity"
   },
   "keywords": [],
   "author": "",
