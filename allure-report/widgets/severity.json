@@ -1,1 +1,1 @@
-[]
+[{"uid":"f147ac2c7237a710","name":"Verify user is able login and logout from the app @sanity","time":{"start":1786298478751,"stop":1786298484426,"duration":5675},"status":"passed","severity":"normal"},{"uid":"ba98916d0542005d","name":"Verify user is able to register successfully @sanity","time":{"start":1786298487208,"stop":1786298491233,"duration":4025},"status":"passed","severity":"normal"}]

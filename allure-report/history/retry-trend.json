@@ -1,1 +1,1 @@
-[{"data":{"run":0,"retry":0}}]
+[{"buildOrder":8,"reportUrl":"http://localhost:8080/job/playwright-local/8/allure","reportName":"AllureReport","data":{"run":2,"retry":0}},{"buildOrder":7,"reportUrl":"http://localhost:8080/job/playwright-local/7/allure","reportName":"AllureReport","data":{"run":2,"retry":0}}]

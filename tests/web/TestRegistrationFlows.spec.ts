@@ -8,6 +8,6 @@ test('Verify user is able to register successfully @sanity', async ({ pageManage
     await pageManager.getHomePage().clickOnRegisterButton();
     expect.soft(await pageManager.getRegistrationPage().getRegistrationPageTitle()).toBe('Register Account');
     await pageManager.getRegistrationPage().fillRegistrationForm(registrationDetails, 'yes');
-    expect.soft(pageManager.getRegistrationPage().getRegistrationConfirmationURL()).toBe('http://localhost/opencart/upload/index.php?route=account/success');
+    expect.soft(pageManager.getRegistrationPage().getRegistrationConfirmationURL()).toBe('https://naveenautomationlabs.com/opencart/index.php?route=account/success');
     expect(await pageManager.getRegistrationPage().getRegistrationConfirmationMessage()).toBe('Your Account Has Been Created!');
 });
