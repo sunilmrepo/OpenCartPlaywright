@@ -2,7 +2,7 @@ import { test, expect } from '../../src/fixtures/PageManagerFixture';
 import { TestConfig } from '../../test.config';
 import { registrationDetails } from '../../testData/RegistrationDetails';
 
-test('Verify user is able to register successfully @sanity', async ({ pageManager }) => {
+test('Verify user is able to register successfully @web @sanity @regression', async ({ pageManager }) => {
     expect.soft(pageManager.getHomePage().getHomePageURL()).toBe(TestConfig.appURL);
     await pageManager.getHomePage().clickOnMyAccountTab();
     await pageManager.getHomePage().clickOnRegisterButton();

@@ -1,0 +1,11 @@
+{
+  bookingid: 16684,
+  booking: {
+    firstname: 'Aurelio',
+    lastname: 'Herzog',
+    totalprice: 38,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-08-16', checkout: '2026-08-21' },
+    additionalneeds: 'Yhh'
+  }
+}

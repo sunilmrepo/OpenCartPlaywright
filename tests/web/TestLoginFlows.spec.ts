@@ -1,7 +1,7 @@
 import { test, expect } from '../../src/fixtures/PageManagerFixture';
 import { TestConfig } from '../../test.config';
 
-test('Verify user is able login and logout from the app @sanity', async ({ pageManager }) => {
+test('Verify user is able login and logout from the app @web @sanity @regression', async ({ pageManager }) => {
     expect.soft(pageManager.getHomePage().getHomePageURL()).toBe(TestConfig.appURL);
     await pageManager.getHomePage().clickOnMyAccountTab();
     await pageManager.getHomePage().clickOnLoginButton();

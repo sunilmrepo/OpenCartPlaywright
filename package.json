@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "sanity": "npx playwright test --grep=@sanity"
+    "sanity": "npx playwright test --grep=@sanity",
+    "web": "npx playwright test --grep=@web",
+    "api": "npx playwright test --grep=@api",
+    "regression": "npx playwright test --grep=@regression"
   },
   "keywords": [],
   "author": "",
@@ -12,12 +15,15 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.62.1",
+    "@types/luxon": "^3.7.4",
     "@types/node": "^26.2.0",
+    "ajv": "^8.20.0",
     "allure-playwright": "^3.10.2"
   },
   "dependencies": {
     "@faker-js/faker": "^10.5.0",
     "csv-parse": "^7.0.2",
+    "luxon": "^3.7.2",
     "xlsx": "^0.18.5"
   }
 }

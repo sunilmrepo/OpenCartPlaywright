@@ -1,0 +1,6 @@
+Call create token api and store the token
+f4b7bf2831089e5
+Call create booking api and store the booking id
+Call get booking api and validate the details of the booking
+Call put booking api and verify the modified details
+Call delete booking api and verify the booking is deleted

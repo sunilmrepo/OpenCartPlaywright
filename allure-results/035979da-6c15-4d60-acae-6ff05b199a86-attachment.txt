@@ -1,0 +1,8 @@
+{
+  firstname: 'Lucas',
+  lastname: 'Collier',
+  totalprice: 319,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-08-16', checkout: '2026-08-21' },
+  additionalneeds: 'wdEnEGra'
+}

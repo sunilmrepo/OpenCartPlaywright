@@ -1,0 +1,11 @@
+{
+  bookingid: 2236,
+  booking: {
+    firstname: 'Gaetano',
+    lastname: 'McGlynn',
+    totalprice: 310,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-08-15', checkout: '2026-08-20' },
+    additionalneeds: 'LFYqvQUYz'
+  }
+}

@@ -1,0 +1,11 @@
+{
+  bookingid: 783,
+  booking: {
+    firstname: 'Elta',
+    lastname: 'Bogisich',
+    totalprice: 67,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-08-16', checkout: '2026-08-21' },
+    additionalneeds: 'UMJTKCZN'
+  }
+}

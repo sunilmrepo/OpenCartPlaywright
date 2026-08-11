@@ -1,0 +1,8 @@
+{
+  firstname: 'Tatyana',
+  lastname: 'Lubowitz',
+  totalprice: 487,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-08-16', checkout: '2026-08-21' },
+  additionalneeds: 'zEGjdN'
+}

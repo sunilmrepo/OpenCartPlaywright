@@ -1,4 +1,5 @@
 import { faker } from "@faker-js/faker";
+import { DateTime } from 'luxon';
 
 export class DataBuilders {
 
@@ -24,5 +25,17 @@ export class DataBuilders {
 
     static generatePassword(): string {
         return faker.internet.password();
+    }
+
+    static generateDate(daysFromNow: number): string {
+        return DateTime.now().plus({ days: daysFromNow }).toFormat('yyyy-MM-dd');
+    }
+
+    static generateRandomInt(maxNumber: number, minNumber?: number) {
+        return faker.number.int({ min: minNumber, max: maxNumber });
+    }
+
+    static generateRandomText(minLength: number, maxLength: number) {
+        return faker.string.alpha({ length: { min: minLength, max: maxLength } });
     }
 }
